@@ -27,14 +27,17 @@ int main ()
 	EstadoJogo estadoAtual = ESTADO_MENU;
 
 	Introducao introducao;
+	Tabuleiro tabuleiro;
+
 	CarregarHistoria(&introducao);
+	InicializarTabuleiro(&tabuleiro);
 
 	
 	// game loop
 	while (!WindowShouldClose())		// run the loop until the user presses ESCAPE or presses the Close button on the window
 	{
-		AtualizarJogo(&estadoAtual, &introducao);
-		DesenharJogo(estadoAtual, &introducao);
+		AtualizarJogo(&estadoAtual, &introducao, &tabuleiro);
+		DesenharJogo(estadoAtual, &introducao, &tabuleiro);
 	}
 
 	
