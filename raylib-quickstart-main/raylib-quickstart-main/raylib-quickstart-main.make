@@ -121,9 +121,13 @@ OBJECTS :=
 GENERATED += $(OBJDIR)/introducao.o
 GENERATED += $(OBJDIR)/jogo.o
 GENERATED += $(OBJDIR)/main.o
+GENERATED += $(OBJDIR)/salvamento.o
+GENERATED += $(OBJDIR)/xadrez.o
 OBJECTS += $(OBJDIR)/introducao.o
 OBJECTS += $(OBJDIR)/jogo.o
 OBJECTS += $(OBJDIR)/main.o
+OBJECTS += $(OBJDIR)/salvamento.o
+OBJECTS += $(OBJDIR)/xadrez.o
 
 # Rules
 # #############################################
@@ -194,6 +198,12 @@ $(OBJDIR)/jogo.o: src/jogo.c
 	@echo "$(notdir $<)"
 	$(SILENT) $(CC) $(ALL_CFLAGS) $(FORCE_INCLUDE) -o "$@" -MF "$(@:%.o=%.d)" -c "$<"
 $(OBJDIR)/main.o: src/main.c
+	@echo "$(notdir $<)"
+	$(SILENT) $(CC) $(ALL_CFLAGS) $(FORCE_INCLUDE) -o "$@" -MF "$(@:%.o=%.d)" -c "$<"
+$(OBJDIR)/salvamento.o: src/salvamento.c
+	@echo "$(notdir $<)"
+	$(SILENT) $(CC) $(ALL_CFLAGS) $(FORCE_INCLUDE) -o "$@" -MF "$(@:%.o=%.d)" -c "$<"
+$(OBJDIR)/xadrez.o: src/xadrez.c
 	@echo "$(notdir $<)"
 	$(SILENT) $(CC) $(ALL_CFLAGS) $(FORCE_INCLUDE) -o "$@" -MF "$(@:%.o=%.d)" -c "$<"
 
