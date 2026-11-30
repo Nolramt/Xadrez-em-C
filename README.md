@@ -2,11 +2,12 @@
 
 1. Extraia o arquivo ZIP.
 2. Abra a pasta principal do projeto (`raylib-quickstart-main`).
-3. Abra o terminal integrado do VS Code utilizando `Ctrl + Shift + '`.
-4. Certifique-se de que o terminal está localizado na pasta principal do projeto, onde está o arquivo `Makefile`.
+3. Abra o terminal integrado do VS Code (`Ctrl + Shift + '`).
+4. Certifique-se de que o terminal está na pasta que contém o arquivo `Makefile`.
 5. Execute os seguintes comandos:
 
 ```powershell
+.\build-MinGW-W64.bat
 mingw32-make
 .\bin\Debug\raylib-quickstart-main.exe
 ```
